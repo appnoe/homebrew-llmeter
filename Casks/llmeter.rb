@@ -1,6 +1,6 @@
 cask "llmeter" do
-  version "1.1.5"
-  sha256 "784d73d73e2d5b3ff3b34b5e5c097118b7ff065cd851a8ac6831771b492c941e"
+  version "1.1.6"
+  sha256 "20534b7b6f995fcf9397608c66fc17d2d5a19210319691a1304cdde347150679"
 
   url "https://github.com/appnoe/homebrew-llmeter/releases/download/v#{version}/LLMeter-#{version}.dmg"
   name "LLMeter"
