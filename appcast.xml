@@ -3,6 +3,25 @@
     <channel>
         <title>LLMeter</title>
         <item>
+            <title>1.2.0</title>
+            <pubDate>Sat, 26 Dec 2026 10:02:51 +0100</pubDate>
+            <link>https://github.com/appnoe/homebrew-llmeter</link>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Geändert</h3>
+<ul>
+<li>Projekte: Läuft eine Sitzung in einem Sammelordner mit mehreren Git-Repositories, zählt sie zu dem Repository, mit dessen Dateien Claude arbeitet. Bisher erschien der Name des Sammelordners.</li>
+</ul>
+<h3>Behoben</h3>
+<ul>
+<li>Ist der Preis eines Modells unbekannt, zeigen Wochensumme, Gruppen, Modelle und Projekte „–“ oder „≥“ statt 0,00 $ bzw. eines zu niedrigen Betrags, und unter dem Diagramm steht ein Hinweis.</li>
+<li>Das Diagramm „Letzte 7 Tage“ zeigt immer alle sieben Tage, auch die ohne Nutzung.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/appnoe/homebrew-llmeter/releases/download/v1.2.0/LLMeter-1.2.0.dmg" length="1952338" type="application/octet-stream" sparkle:edSignature="0710t+tors6cKFm9FqSnP4LQdD5Ab3XtWfEMs+T891dZIj7j6mSW2X+Y96b15V/mOfj1BCnyVISGw8fCKEQ1AA=="/>
+        </item>
+        <item>
             <title>1.1.6</title>
             <pubDate>Tue, 22 Dec 2026 19:08:53 +0100</pubDate>
             <link>https://github.com/appnoe/homebrew-llmeter</link>
@@ -33,20 +52,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/appnoe/homebrew-llmeter/releases/download/v1.1.5/LLMeter-1.1.5.dmg" length="1923439" type="application/octet-stream" sparkle:edSignature="Uugpl1RuZx4RSRBg04nc+KtkzgmWA6NCPLZasQcW9lTvHnz5fL2zMvXTz7t4fJihKkFXInXPfmh8VXxluR2dAg=="/>
-        </item>
-        <item>
-            <title>1.1.4</title>
-            <pubDate>Wed, 21 Oct 2026 22:19:22 +0200</pubDate>
-            <link>https://github.com/appnoe/homebrew-llmeter</link>
-            <sparkle:version>7</sparkle:version>
-            <sparkle:shortVersionString>1.1.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>Geändert</h3>
-<ul>
-<li>Die Fußleiste im Fenster der Menüleiste zeigt alle Aktionen als Symbole: Aktualisieren (⌘R), Über, Einstellungen (⌘,) und Beenden (⌘Q). Der Name steht im Tooltip und für VoiceOver.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/appnoe/homebrew-llmeter/releases/download/v1.1.4/LLMeter-1.1.4.dmg" length="1921967" type="application/octet-stream" sparkle:edSignature="e0134ko3kzPVIKhFV+XnVE7qhps6Pi5t7f+utIKXPgfE9rA1u/TywxXnuKxlnxFZro7VTUF23JSuvuTXaCx8CA=="/>
         </item>
     </channel>
 </rss>
